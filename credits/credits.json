@@ -1,6 +1,71 @@
 {
- "updated_at": "2026-11-28T07:12:21+00:00",
+ "updated_at": "2026-11-28T16:06:26+00:00",
  "posts": [
+  {
+   "slug": "new-202611212320-14-day-online-returns",
+   "title": "New to Prague / Czech Republic: Bought online? You have 14 days to return it 📦",
+   "permalink": "https://www.instagram.com/p/DgSpQjBFB4p/",
+   "published_at": "2026-11-28T16:06:20+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Brno-Novy Liskovec - Kluchova street from east 02.jpg",
+     "author": "Kirk",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Brno-Novy_Liskovec_-_Kluchova_street_from_east_02.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Chotěšov (okres Litoměřice), okolní krajina.JPG",
+     "author": "Juan de Vojníkov",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Chot%C4%9B%C5%A1ov_(okres_Litom%C4%9B%C5%99ice),_okoln%C3%AD_krajina.JPG",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Jewish Quarter, Třebíč, Czech Republic.jpg",
+     "author": "John Williams",
+     "license": "CC BY 2.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Jewish_Quarter,_T%C5%99eb%C3%AD%C4%8D,_Czech_Republic.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+     "slide": 4,
+     "title": "Jana Želivského, zastávka Mezi hřbitovy.jpg",
+     "author": "cs:ŠJů",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Jana_%C5%BDelivsk%C3%A9ho,_zast%C3%A1vka_Mezi_h%C5%99bitovy.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Brno-Černovice - Houses in the far western part of the Olomoucká street, from north.jpg",
+     "author": "Kirk",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Brno-%C4%8Cernovice_-_Houses_in_the_far_western_part_of_the_Olomouck%C3%A1_street,_from_north.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 6,
+     "title": "Bins of second-hand action figures priced from R$10 to R$18 at a flea market, São Paulo.jpg",
+     "author": "Wilfredor",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Bins_of_second-hand_action_figures_priced_from_R$10_to_R$18_at_a_flea_market,_S%C3%A3o_Paulo.jpg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 7,
+     "title": "Attackfoto - In the photostudio (10246934063).jpg",
+     "author": "Susanne Nilsson",
+     "license": "CC BY-SA 2.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Attackfoto_-_In_the_photostudio_(10246934063).jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "new-202611212320-prague-street-parking-app",
    "title": "New to Prague / Czech Republic: Paying for Prague street parking by app: 4 things to know 📱",
