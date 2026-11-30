@@ -1,6 +1,74 @@
 {
- "updated_at": "2026-11-30T07:12:34+00:00",
+ "updated_at": "2026-11-30T16:02:31+00:00",
  "posts": [
+  {
+   "slug": "cal-202611212320-skolka-culture",
+   "title": "A Californian in Prague: In California, preschool means sneakers. In Prague, školka means slippers. 🩴",
+   "permalink": "https://www.instagram.com/p/DgXyRoAjR2t/",
+   "published_at": "2026-11-30T16:02:23+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Brno, Smetanova 7.JPG",
+     "author": "Michal Klajban",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Brno,_Smetanova_7.JPG",
+     "found_via": "Openverse",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Žižkov, Jana Želivského, od křižovatky Želivského.jpg",
+     "author": "ŠJů",
+     "license": "CC BY 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:%C5%BDi%C5%BEkov,_Jana_%C5%BDelivsk%C3%A9ho,_od_k%C5%99i%C5%BEovatky_%C5%BDelivsk%C3%A9ho.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Brno-Novy Liskovec - Upatni street 03.jpg",
+     "author": "Kirk",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Brno-Novy_Liskovec_-_Upatni_street_03.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 4,
+     "title": "Sleeping bunks for daytime nap (7291602688).jpg",
+     "author": "Peretz Partensky from San Francisco, USA",
+     "license": "CC BY 2.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Sleeping_bunks_for_daytime_nap_(7291602688).jpg",
+     "found_via": "Openverse",
+     "license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Kneipp-Kindergarten Bad Liebenstein Pic3.JPG",
+     "author": "EACC80",
+     "license": "CC BY 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Kneipp-Kindergarten_Bad_Liebenstein_Pic3.JPG",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "slide": 6,
+     "title": "New houses on Bělohorská street in Brno-Juliánov.JPG",
+     "author": "Kirk",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:New_houses_on_B%C4%9Blohorsk%C3%A1_street_in_Brno-Juli%C3%A1nov.JPG",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 7,
+     "title": "Brno, Sirotkova 73.jpg",
+     "author": "palickap",
+     "license": "CC BY 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Brno,_Sirotkova_73.jpg",
+     "found_via": "Openverse",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "new-202611292320-english-czech-republic-get-by",
    "title": "New to Prague / Czech Republic: English works in Prague. A little Czech works better. 🇨🇿",
