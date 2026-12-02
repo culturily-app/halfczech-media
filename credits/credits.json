@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-01T19:07:42+00:00",
+ "updated_at": "2026-12-02T07:11:32+00:00",
  "posts": [
+  {
+   "slug": "cal-202612011725-daylight-saving-dark-winter-prague-calif",
+   "title": "A Californian in Prague: In California, winter is bright. In Prague, I hunt daylight. 🌅",
+   "permalink": "https://www.instagram.com/p/Dgb_Ojyjolb/",
+   "published_at": "2026-12-02T07:11:26+00:00",
+   "photos": [
+    {
+     "slide": 3,
+     "title": "Prague Sunset.jpg",
+     "author": "Teije Visser",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Prague_Sunset.jpg",
+     "found_via": "Openverse",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "cal-202611232320-czech-official-stamps-and-forms-razitko",
    "title": "A Californian in Prague: In California, I sign and move on. In Prague, official papers want a razítko. 📄",
