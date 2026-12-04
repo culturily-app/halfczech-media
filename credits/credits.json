@@ -1,6 +1,63 @@
 {
- "updated_at": "2026-12-04T16:12:23+00:00",
+ "updated_at": "2026-12-04T19:05:49+00:00",
  "posts": [
+  {
+   "slug": "new-202612032320-set-lunch-groceries-prices",
+   "title": "New to Prague / Czech Republic: 120 crowns: soup and a main course in Prague, against 500 for dinner",
+   "permalink": null,
+   "published_at": "2026-12-04T19:05:49+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Kaninchenkeule und Böhmische Knödel.jpg",
+     "author": "Claus Ableiter",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Kaninchenkeule_und_B%C3%B6hmische_Kn%C3%B6del.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Wenceslas Square 2010 02.jpg",
+     "author": "Perituss",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Wenceslas_Square_2010_02.jpg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Wenceslas Square 2010.jpg",
+     "author": "Perituss",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Wenceslas_Square_2010.jpg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 4,
+     "title": "Cheb Eger Egerer Stöckl Špalíček Krammergasse-0195.jpg",
+     "author": "Isiwal",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Cheb_Eger_Egerer_St%C3%B6ckl_%C5%A0pal%C3%AD%C4%8Dek_Krammergasse-0195.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Czech-2013-Prague-Astronomical clock face.jpg",
+     "author": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Czech-2013-Prague-Astronomical_clock_face.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 6,
+     "title": "Cheb Eger Egerer Stöckl Špalíček-0209.jpg",
+     "author": "Isiwal",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Cheb_Eger_Egerer_St%C3%B6ckl_%C5%A0pal%C3%AD%C4%8Dek-0209.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "cal-202612032320-paid-public-toilets-prague-california-co",
    "title": "A Californian in Prague: Why a Prague public toilet wants coins, and what California does instead",
