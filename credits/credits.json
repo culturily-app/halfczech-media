@@ -1,6 +1,63 @@
 {
- "updated_at": "2026-12-04T07:06:28+00:00",
+ "updated_at": "2026-12-04T16:10:39+00:00",
  "posts": [
+  {
+   "slug": "cal-202612032320-paid-public-toilets-prague-california-co",
+   "title": "A Californian in Prague: Why a Prague public toilet wants coins, and what California does instead",
+   "permalink": null,
+   "published_at": "2026-12-04T16:10:39+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Wenceslas square Prague.jpg",
+     "author": "Szombat78",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Wenceslas_square_Prague.jpg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Pražská botanická zahrada, turniket (01).jpg",
+     "author": "ŠJů",
+     "license": "CC BY 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%A1_botanick%C3%A1_zahrada,_turniket_(01).jpg",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Prague Main Railway Station Ceiling Lights.jpg",
+     "author": "AVDLCZ",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Prague_Main_Railway_Station_Ceiling_Lights.jpg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Wenceslas Square 2010 01.jpg",
+     "author": "Perituss",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Wenceslas_Square_2010_01.jpg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 6,
+     "title": "Prague Charles Bridge 2021 11.jpg",
+     "author": "Scotch Mist",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Prague_Charles_Bridge_2021_11.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 7,
+     "title": "Zoo Praha Troja, toalety a občerstvení U vyder (01).jpg",
+     "author": "Alena Pokorná",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Zoo_Praha_Troja,_toalety_a_ob%C4%8Derstven%C3%AD_U_vyder_(01).jpg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "new-202612032320-czech-statistics-compared-part-2-eu-aver",
    "title": "New to Prague / Czech Republic: 3 Czech statistics that stand out from the EU average (Part 2)",
