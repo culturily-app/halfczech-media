@@ -1,6 +1,54 @@
 {
- "updated_at": "2026-12-03T20:49:26+00:00",
+ "updated_at": "2026-12-04T07:05:49+00:00",
  "posts": [
+  {
+   "slug": "new-202612032320-czech-statistics-compared-part-2-eu-aver",
+   "title": "New to Prague / Czech Republic: 3 Czech statistics that stand out from the EU average (Part 2)",
+   "permalink": null,
+   "published_at": "2026-12-04T07:05:49+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Prague castle panorama.jpg",
+     "author": "Estec sarl., Les hôtels pas chers a Prague",
+     "license": "CC BY 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Prague_castle_panorama.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Litomysl (26840069439).jpg",
+     "author": "Herbert Frank from Wien (Vienna), AT",
+     "license": "CC BY 2.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Litomysl_(26840069439).jpg",
+     "license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Loket castle-0413.jpg",
+     "author": "Isiwal",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Loket_castle-0413.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 4,
+     "title": "KŠ N3.JPG",
+     "author": "Zákupák",
+     "license": "Public domain",
+     "file_page": "https://commons.wikimedia.org/wiki/File:K%C5%A0_N3.JPG"
+    },
+    {
+     "slide": 5,
+     "title": "Náměstí Zachariáše z Hradce in the fog.jpg",
+     "author": "Pudelek",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:N%C3%A1m%C4%9Bst%C3%AD_Zachari%C3%A1%C5%A1e_z_Hradce_in_the_fog.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "new-202612032002-move-in-relatives-landlord-consent",
    "title": "New to Prague / Czech Republic: I checked who can move in without asking a Czech landlord. The list is short",
