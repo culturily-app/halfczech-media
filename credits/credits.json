@@ -1,6 +1,62 @@
 {
- "updated_at": "2026-12-05T16:01:26+00:00",
+ "updated_at": "2026-12-05T19:10:48+00:00",
  "posts": [
+  {
+   "slug": "new-202612032320-prague-vltava-ferries-ticket",
+   "title": "New to Prague / Czech Republic: One Prague city ticket also crosses the Vltava by ferry, bike included",
+   "permalink": null,
+   "published_at": "2026-12-05T19:10:48+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Storm In Prague (223836391).jpeg",
+     "author": "Artem Kavalerov",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Storm_In_Prague_(223836391).jpeg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Vltava, Rohan Boat Prague (01).jpg",
+     "author": "ŠJů",
+     "license": "CC BY 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Vltava,_Rohan_Boat_Prague_(01).jpg",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Vltava u Rohanského ostrova, z přívozu P7 po proudu.jpg",
+     "author": "ŠJů",
+     "license": "CC BY 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Vltava_u_Rohansk%C3%A9ho_ostrova,_z_p%C5%99%C3%ADvozu_P7_po_proudu.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "slide": 4,
+     "title": "Libcice nad Vltavou PZ CZ - ferry 026.jpg",
+     "author": "User:Miaow Miaow",
+     "license": "Public domain",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Libcice_nad_Vltavou_PZ_CZ_-_ferry_026.jpg"
+    },
+    {
+     "slide": 5,
+     "title": "Prague - Vltava ^ 4 Bridges - panoramio.jpg",
+     "author": "Alireza Javaheri",
+     "license": "CC BY 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Prague_-_Vltava_%5E_4_Bridges_-_panoramio.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "slide": 6,
+     "title": "Vltava river in Prague.jpg",
+     "author": "Dmitry A. Mottl",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Vltava_river_in_Prague.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "cal-202612042320-czech-numbers-eu-electricity-housing-eid",
    "title": "A Californian in Prague: 3 Czech numbers set against the EU, from electricity to housing",
