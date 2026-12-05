@@ -1,6 +1,55 @@
 {
- "updated_at": "2026-12-05T07:11:28+00:00",
+ "updated_at": "2026-12-05T16:00:47+00:00",
  "posts": [
+  {
+   "slug": "cal-202612042320-czech-numbers-eu-electricity-housing-eid",
+   "title": "A Californian in Prague: 3 Czech numbers set against the EU, from electricity to housing",
+   "permalink": null,
+   "published_at": "2026-12-05T16:00:46+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Plzeň - Náměstí Republiky - Panorama View 360° 13.jpg",
+     "author": "Txllxt TxllxT",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Plze%C5%88_-_N%C3%A1m%C4%9Bst%C3%AD_Republiky_-_Panorama_View_360%C2%B0_13.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Tatra KT8D5N 1734, Brno, Ostravská 01.jpg",
+     "author": "Michal Gregor",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Tatra_KT8D5N_1734,_Brno,_Ostravsk%C3%A1_01.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Liberecká radnice - Liberec town hall - panoramio.jpg",
+     "author": "Martin1",
+     "license": "CC BY 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Libereck%C3%A1_radnice_-_Liberec_town_hall_-_panoramio.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "slide": 4,
+     "title": "Olomouc, Žerotínovo náměstí 3, Panská.jpg",
+     "author": "ŠJů",
+     "license": "CC BY 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Olomouc,_%C5%BDerot%C3%ADnovo_n%C3%A1m%C4%9Bst%C3%AD_3,_Pansk%C3%A1.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Český Krumlov, Czechia, 20250504 1247 8845.jpg",
+     "author": "Jakub Hałun",
+     "license": "CC BY 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:%C4%8Cesk%C3%BD_Krumlov,_Czechia,_20250504_1247_8845.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "new-202612032002-czech-insurer-refund-dental-hygiene-chec",
    "title": "New to Prague / Czech Republic: Money back from a Czech health insurer: up to 50% of a dental hygiene bill",
