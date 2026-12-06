@@ -1,6 +1,62 @@
 {
- "updated_at": "2026-12-06T07:11:30+00:00",
+ "updated_at": "2026-12-06T19:11:08+00:00",
  "posts": [
+  {
+   "slug": "cal-202612042320-american-slang-no-czech-equivalent",
+   "title": "A Californian in Prague: American slang with no Czech twin, and what Czechs say instead",
+   "permalink": null,
+   "published_at": "2026-12-06T19:11:07+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Prague old town square panorama.jpg",
+     "author": "Estec GmbH, Billig Hotel in Prag",
+     "license": "CC BY 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Prague_old_town_square_panorama.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Old Town Square (Prague) (6).jpg",
+     "author": "Radosław Botev",
+     "license": "CC BY 3.0 pl",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Old_Town_Square_(Prague)_(6).jpg"
+    },
+    {
+     "slide": 4,
+     "title": "2024 tram track opening at Pankrác 09.jpg",
+     "author": "Joker Island",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:2024_tram_track_opening_at_Pankr%C3%A1c_09.jpg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 5,
+     "title": "2024 tram track opening at Pankrác 12.jpg",
+     "author": "Joker Island",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:2024_tram_track_opening_at_Pankr%C3%A1c_12.jpg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 6,
+     "title": "Prague Charles Bridge 2021 22.jpg",
+     "author": "Scotch Mist",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Prague_Charles_Bridge_2021_22.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 7,
+     "title": "Prague Charles Bridge 2021 04.jpg",
+     "author": "Scotch Mist",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Prague_Charles_Bridge_2021_04.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "new-202612042320-czech-numbers-compared-eu-average",
    "title": "New to Prague / Czech Republic: 3 Czech numbers set against the EU average, with one surprising lead",
