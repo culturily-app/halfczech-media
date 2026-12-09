@@ -1,6 +1,55 @@
 {
- "updated_at": "2026-12-09T07:07:29+00:00",
+ "updated_at": "2026-12-09T16:10:59+00:00",
  "posts": [
+  {
+   "slug": "cal-202612082320-czech-numbers-beside-the-eu-web-trouble-",
+   "title": "A Californian in Prague: 3 Czech numbers beside the EU average: web trouble, jobs, green power",
+   "permalink": null,
+   "published_at": "2026-12-09T16:10:58+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Prague Old Town Square, October 2022.jpg",
+     "author": "TheDumpy",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Prague_Old_Town_Square,_October_2022.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Liberec Rathaus lub 2024-08-08.jpg",
+     "author": "Britta Beck",
+     "license": "CC BY 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Liberec_Rathaus_lub_2024-08-08.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Olomouc, Žerotínovo náměstí (01).jpg",
+     "author": "ŠJů",
+     "license": "CC BY 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Olomouc,_%C5%BDerot%C3%ADnovo_n%C3%A1m%C4%9Bst%C3%AD_(01).jpg",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "slide": 4,
+     "title": "Overview of Mikulov from Svatý Kopeček 2020 02.jpg",
+     "author": "Tadeáš Bednarz",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Overview_of_Mikulov_from_Svat%C3%BD_Kope%C4%8Dek_2020_02.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Tram Tatra T3 ina Prague.JPG",
+     "author": "Pudelek (Marcin Szala)",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Tram_Tatra_T3_ina_Prague.JPG",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "cal-202612072320-czech-numbers-italy-germany-luxembourg-j",
    "title": "A Californian in Prague: 3 Czech numbers beside Italy, Germany and Luxembourg, from jobs to housing costs",
