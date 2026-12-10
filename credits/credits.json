@@ -1,6 +1,72 @@
 {
- "updated_at": "2026-12-10T07:12:41+00:00",
+ "updated_at": "2026-12-10T16:10:45+00:00",
  "posts": [
+  {
+   "slug": "cal-202612092320-czech-tilt-windows",
+   "title": "A Californian in Prague: My California windows slide. Czech windows tilt, and that changes the whole room",
+   "permalink": null,
+   "published_at": "2026-12-10T16:10:45+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Facade - Prague - Czech Republic - 04.jpg",
+     "author": "Adam Jones, Ph.D.",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Facade_-_Prague_-_Czech_Republic_-_04.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 2,
+     "title": "White Window (233542971).jpeg",
+     "author": "Martin Kopta",
+     "license": "CC BY 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:White_Window_(233542971).jpeg",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Arnika a 2892.jpg",
+     "author": "cs:ŠJů",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Arnika_a_2892.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 4,
+     "title": "Orlová II. etapa 2021 (1).jpg",
+     "author": "Tadeáš Bednarz",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Orlov%C3%A1_II._etapa_2021_(1).jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Orlová IV. etapa 2021 (6).jpg",
+     "author": "Tadeáš Bednarz",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Orlov%C3%A1_IV._etapa_2021_(6).jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 6,
+     "title": "Větrný mlýn (7980549903).jpg",
+     "author": "larsjuh",
+     "license": "CC BY 2.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:V%C4%9Btrn%C3%BD_ml%C3%BDn_(7980549903).jpg",
+     "license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+     "slide": 1,
+     "title": "Horse Barn (1860s).jpg",
+     "author": "Greghenderson2006",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Horse_Barn_(1860s).jpg",
+     "found_via": "Openverse",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "new-202612092320-czech-statistics-compared-part-3-graduat",
    "title": "New to Prague / Czech Republic: 3 Czech numbers against the EU, from graduate jobs to housing costs (Part 3)",
