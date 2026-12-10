@@ -1,6 +1,55 @@
 {
- "updated_at": "2026-12-09T19:12:43+00:00",
+ "updated_at": "2026-12-10T07:10:54+00:00",
  "posts": [
+  {
+   "slug": "new-202612092320-czech-statistics-compared-part-3-graduat",
+   "title": "New to Prague / Czech Republic: 3 Czech numbers against the EU, from graduate jobs to housing costs (Part 3)",
+   "permalink": null,
+   "published_at": "2026-12-10T07:10:53+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Panorama of Prague - panoramio (5).jpg",
+     "author": "Mister No",
+     "license": "CC BY 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Prague_-_panoramio_(5).jpg",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Prag tram line 5 20140525-RM-084849.jpg",
+     "author": "Ermell",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Prag_tram_line_5_20140525-RM-084849.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Škoda 15T, smyčka Radlická.jpg",
+     "author": "Honza Groh (Jagro)",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_15T,_smy%C4%8Dka_Radlick%C3%A1.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 4,
+     "title": "Panorama of Prague - panoramio.jpg",
+     "author": "Mister No",
+     "license": "CC BY 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Prague_-_panoramio.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Loket, Czech Republic - panoramio (6).jpg",
+     "author": "Eva Rešová",
+     "license": "CC BY 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Loket,_Czech_Republic_-_panoramio_(6).jpg",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "cal-202612082320-how-are-you-small-talk-czech-california",
    "title": "A Californian in Prague: 'How are you?' is just hello in California. In Prague it's a real question.",
