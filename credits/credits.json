@@ -1,6 +1,63 @@
 {
- "updated_at": "2026-12-10T16:11:34+00:00",
+ "updated_at": "2026-12-10T19:01:02+00:00",
  "posts": [
+  {
+   "slug": "cal-202612052320-czech-numbers-vs-eu-green-power-housing-",
+   "title": "A Californian in Prague: 4 Czech numbers against the EU, from green power to who skips the eID",
+   "permalink": null,
+   "published_at": "2026-12-10T19:01:01+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Liberec Town Hall 3.jpg",
+     "author": "NeoMeesje",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Liberec_Town_Hall_3.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Krkonoše mountains in winter 2018 02.jpg",
+     "author": "Pudelek",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Krkono%C5%A1e_mountains_in_winter_2018_02.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Aufnahmen Dom St. Barbara in Kutná Hora (Kuttenberg) 21.jpg",
+     "author": "JensKunstfreund",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Aufnahmen_Dom_St._Barbara_in_Kutn%C3%A1_Hora_(Kuttenberg)_21.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 4,
+     "title": "Pohled na Smetanovo náměstí, Litomyšl 2019.jpg",
+     "author": "Tadeáš Bednarz",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Pohled_na_Smetanovo_n%C3%A1m%C4%9Bst%C3%AD,_Litomy%C5%A1l_2019.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Znojmo, radnice, věž v noci.jpg",
+     "author": "Palickap",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Znojmo,_radnice,_v%C4%9B%C5%BE_v_noci.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 6,
+     "title": "Prague in Autumn - 49080211922.jpg",
+     "author": "rboed*",
+     "license": "CC BY 2.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Prague_in_Autumn_-_49080211922.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/2.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "cal-202612092320-czech-tilt-windows",
    "title": "A Californian in Prague: My California windows slide. Czech windows tilt, and that changes the whole room",
