@@ -1,6 +1,71 @@
 {
- "updated_at": "2026-12-11T16:12:54+00:00",
+ "updated_at": "2026-12-11T19:06:10+00:00",
  "posts": [
+  {
+   "slug": "new-202612072320-offline-maps-hiking-biking-trails",
+   "title": "New to Prague / Czech Republic: 5 offline map features for hiking and biking trails, no signal needed",
+   "permalink": null,
+   "published_at": "2026-12-11T19:06:10+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "The path to the elven kingdom is open to you now... - Flickr - tmoravec.jpg",
+     "author": "Ted Moravec",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:The_path_to_the_elven_kingdom_is_open_to_you_now..._-_Flickr_-_tmoravec.jpg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Podbřezí, Škutina, Dědina river valley.jpg",
+     "author": "Pavel Hrdlička (Czech Wikipedia user Packa)",
+     "license": "CC BY 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Podb%C5%99ez%C3%AD,_%C5%A0kutina,_D%C4%9Bdina_river_valley.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Záběhlická separated infrastructure.jpg",
+     "author": "Martin2035",
+     "license": "CC BY 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Z%C3%A1b%C4%9Bhlick%C3%A1_separated_infrastructure.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "slide": 4,
+     "title": "Krkonoše, z Pasek nad Jizerou.jpg",
+     "author": "cs:ŠJů",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Krkono%C5%A1e,_z_Pasek_nad_Jizerou.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Rock round Pravčická brána (1).jpg",
+     "author": "Huhulenik",
+     "license": "CC BY 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Rock_round_Prav%C4%8Dick%C3%A1_br%C3%A1na_(1).jpg",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "slide": 6,
+     "title": "Krkonoše, z Pasek nad Jizerou (01).jpg",
+     "author": "cs:ŠJů",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Krkono%C5%A1e,_z_Pasek_nad_Jizerou_(01).jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 7,
+     "title": "Bicycle path of the Vltava (Moldau) north of Prague, Czech Republic. - panoramio.jpg",
+     "author": "Maarten Sepp",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Bicycle_path_of_the_Vltava_(Moldau)_north_of_Prague,_Czech_Republic._-_panoramio.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "cal-202612092320-kofola-czech-cola-compared-with-coke",
    "title": "A Californian in Prague: Coke is my California cola. The Czech answer is Kofola, and it comes on tap 🥤",
