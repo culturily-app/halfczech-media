@@ -1,6 +1,61 @@
 {
- "updated_at": "2026-12-11T19:08:09+00:00",
+ "updated_at": "2026-12-12T07:10:51+00:00",
  "posts": [
+  {
+   "slug": "cal-202612092320-restaurant-water-ordered-and-paid-for",
+   "title": "A Californian in Prague: My California table gets water before I sit. In Prague, water is a line on the bill",
+   "permalink": null,
+   "published_at": "2026-12-12T07:10:51+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Palais Rožmberk - Wohnzimmer Lesetisch.jpg",
+     "author": "Wolfgang Sauber",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Palais_Ro%C5%BEmberk_-_Wohnzimmer_Lesetisch.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Königswart Schloss - Speisesaal 2 Tisch.jpg",
+     "author": "Wolfgang Sauber",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:K%C3%B6nigswart_Schloss_-_Speisesaal_2_Tisch.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Seeberg interier porcelan 1.jpg",
+     "author": "Karelj",
+     "license": "Public domain",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Seeberg_interier_porcelan_1.jpg"
+    },
+    {
+     "slide": 4,
+     "title": "Harrachsche Huette 001.JPG",
+     "author": "Gryffindor",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Harrachsche_Huette_001.JPG",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Old Town Square (Prague) (5).jpg",
+     "author": "Radosław Botev",
+     "license": "CC BY 3.0 pl",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Old_Town_Square_(Prague)_(5).jpg"
+    },
+    {
+     "slide": 6,
+     "title": "Stefanik bridge from Vltava river, Prague 2.jpg",
+     "author": "Slyronit",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Stefanik_bridge_from_Vltava_river,_Prague_2.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "new-202612072320-offline-maps-hiking-biking-trails",
    "title": "New to Prague / Czech Republic: 5 offline map features for hiking and biking trails, no signal needed",
