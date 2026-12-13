@@ -1,6 +1,54 @@
 {
- "updated_at": "2026-12-13T16:07:56+00:00",
+ "updated_at": "2026-12-13T19:00:49+00:00",
  "posts": [
+  {
+   "slug": "new-202612122320-czech-numbers-eurostat-jobs-degrees-hous",
+   "title": "New to Prague / Czech Republic: 3 Czech numbers on jobs, degrees and housing that sit apart from the EU",
+   "permalink": null,
+   "published_at": "2026-12-13T19:00:48+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Tatra KT8D5R.N2 1720, Brno, Ostravská 03.jpg",
+     "author": "Michal Gregor",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Tatra_KT8D5R.N2_1720,_Brno,_Ostravsk%C3%A1_03.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Olomouc, Žerotínovo náměstí, zdola.jpg",
+     "author": "ŠJů",
+     "license": "CC BY 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Olomouc,_%C5%BDerot%C3%ADnovo_n%C3%A1m%C4%9Bst%C3%AD,_zdola.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Helmovský jez, Štefánikův most a Pražský hrad, ze Štvanice (01).jpg",
+     "author": "ŠJů",
+     "license": "CC BY 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Helmovsk%C3%BD_jez,_%C5%A0tef%C3%A1nik%C5%AFv_most_a_Pra%C5%BEsk%C3%BD_hrad,_ze_%C5%A0tvanice_(01).jpg",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "slide": 4,
+     "title": "Vršovický Husův sbor 1.jpg",
+     "author": "VitVit",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Vr%C5%A1ovick%C3%BD_Hus%C5%AFv_sbor_1.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Turm des Schloss Český Krumlov bei Nacht.jpg",
+     "author": "Marco Almbauer",
+     "license": "Public domain",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Turm_des_Schloss_%C4%8Cesk%C3%BD_Krumlov_bei_Nacht.jpg"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "new-202612122320-czech-vignette-electronic-motorway-price",
    "title": "New to Prague / Czech Republic: 5 numbers on the Czech vignette that replaced the windshield sticker",
