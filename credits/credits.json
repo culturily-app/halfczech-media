@@ -1,6 +1,63 @@
 {
- "updated_at": "2026-12-13T19:02:22+00:00",
+ "updated_at": "2026-12-14T07:10:58+00:00",
  "posts": [
+  {
+   "slug": "cal-202612082320-lyzak-school-ski-week",
+   "title": "A Californian in Prague: My California brain on the Czech school ski week: 4 surprises ⛷️",
+   "permalink": null,
+   "published_at": "2026-12-14T07:10:58+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Pozor vlek.jpg",
+     "author": "Honza Groh",
+     "license": "CC BY 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Pozor_vlek.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Černý Důl, vlek Skalka.jpg",
+     "author": "ŠJů",
+     "license": "CC BY 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:%C4%8Cern%C3%BD_D%C5%AFl,_vlek_Skalka.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Blatno, Mezihoří, ski tow 2.jpg",
+     "author": "Pavel Hrdlička (Czech Wikipedia user Packa)",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Blatno,_Meziho%C5%99%C3%AD,_ski_tow_2.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 4,
+     "title": "Janske Lazne sjezdovka.jpg",
+     "author": "JiriMatejicek",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Janske_Lazne_sjezdovka.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Janské Lázně, Černá hora, sjezdovka 15a Přejezdová.jpg",
+     "author": "ŠJů",
+     "license": "CC BY 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Jansk%C3%A9_L%C3%A1zn%C4%9B,_%C4%8Cern%C3%A1_hora,_sjezdovka_15a_P%C5%99ejezdov%C3%A1.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "slide": 6,
+     "title": "8771-H. decipiens-Labská bouda-02.08.2018.jpg",
+     "author": "Vojtěch Zavadil",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:8771-H._decipiens-Labsk%C3%A1_bouda-02.08.2018.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "new-202612122320-czech-numbers-eurostat-jobs-degrees-hous",
    "title": "New to Prague / Czech Republic: 3 Czech numbers on jobs, degrees and housing that sit apart from the EU",
