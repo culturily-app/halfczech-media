@@ -1,6 +1,56 @@
 {
- "updated_at": "2026-12-17T07:07:19+00:00",
+ "updated_at": "2026-12-17T16:10:55+00:00",
  "posts": [
+  {
+   "slug": "cal-202612102320-czech-sklep-cellar-flat",
+   "title": "A Californian in Prague: My California flat has a closet. A Czech flat often has its own cellar: the sklep",
+   "permalink": null,
+   "published_at": "2026-12-17T16:10:55+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Orlová IV. etapa 2021 (5).jpg",
+     "author": "Tadeáš Bednarz",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Orlov%C3%A1_IV._etapa_2021_(5).jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Fountain Valley, California (6013249267).jpg",
+     "author": "Ken Lund from Reno, Nevada, USA",
+     "license": "CC BY-SA 2.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Fountain_Valley,_California_(6013249267).jpg",
+     "found_via": "Openverse",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Orlová IV. etapa 2021 (1).jpg",
+     "author": "Tadeáš Bednarz",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Orlov%C3%A1_IV._etapa_2021_(1).jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 4,
+     "title": "Mutenice wine cellar 4841.JPG",
+     "author": "Hynek Moravec",
+     "license": "CC BY 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Mutenice_wine_cellar_4841.JPG",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "slide": 6,
+     "title": "View of vineyards from Slunečná observation tower 2020 03.jpg",
+     "author": "Tadeáš Bednarz",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:View_of_vineyards_from_Slune%C4%8Dn%C3%A1_observation_tower_2020_03.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "cal-202612162320-sick-day-doctor-s-note-neschopenka-calif",
    "title": "A Californian in Prague: In California, a sick day often starts with a text to the boss. In Prague, it starts somewhere else entirely.",
