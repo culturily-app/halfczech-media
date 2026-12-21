@@ -1,6 +1,77 @@
 {
- "updated_at": "2026-12-20T16:12:55+00:00",
+ "updated_at": "2026-12-21T07:10:53+00:00",
  "posts": [
+  {
+   "slug": "cal-202612202320-summer-without-air-conditioning-czech-fl",
+   "title": "A Californian in Prague: Summer with no air conditioning: my California brain met a Czech cooling system 🌞",
+   "permalink": null,
+   "published_at": "2026-12-21T07:10:52+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Vltava in Prague 2014 017.jpg",
+     "author": "Yamen",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Vltava_in_Prague_2014_017.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Vysoká Lípa 20260920 02.jpg",
+     "author": "NutzerAusBerlin",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Vysok%C3%A1_L%C3%ADpa_20260920_02.jpg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 3,
+     "title": "3rd courtyard (Prague Castle).jpg",
+     "author": "Radosław Botev",
+     "license": "CC BY 3.0 pl",
+     "file_page": "https://commons.wikimedia.org/wiki/File:3rd_courtyard_(Prague_Castle).jpg"
+    },
+    {
+     "slide": 4,
+     "title": "Vltava in Prague 2014 008.jpg",
+     "author": "Yamen",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Vltava_in_Prague_2014_008.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Bohnice, V Zámcích 12, pohled podél řeky.jpg",
+     "author": "ŠJů",
+     "license": "CC BY 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Bohnice,_V_Z%C3%A1mc%C3%ADch_12,_pohled_pod%C3%A9l_%C5%99eky.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "slide": 6,
+     "title": "Prague Castle 2nd Courtyard.jpg",
+     "author": "user:Diligent",
+     "license": "Public domain",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Prague_Castle_2nd_Courtyard.jpg"
+    },
+    {
+     "slide": 7,
+     "title": "Hostýn Czech Republic (2).jpg",
+     "author": "Sylwia Botev",
+     "license": "CC BY 3.0 pl",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Host%C3%BDn_Czech_Republic_(2).jpg"
+    },
+    {
+     "slide": 1,
+     "title": "Gold River Sunrise, CA, 24-11-2015 42.jpg",
+     "author": "dsearls",
+     "license": "CC BY 2.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Gold_River_Sunrise,_CA,_24-11-2015_42.jpg",
+     "found_via": "Openverse",
+     "license_url": "https://creativecommons.org/licenses/by/2.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "cal-202612152320-czech-numbers-backwards-jedenadvacet",
    "title": "A Californian in Prague: Czech says one-and-twenty, not twenty-one: my California ear needs a minute 🔢",
