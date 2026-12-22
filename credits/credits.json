@@ -1,6 +1,62 @@
 {
- "updated_at": "2026-12-21T16:11:47+00:00",
+ "updated_at": "2026-12-22T07:05:51+00:00",
  "posts": [
+  {
+   "slug": "cal-202612212320-december-sunset-california-light",
+   "title": "A Californian in Prague: Dark before the workday ends: your California clock meets a Czech December 🌆",
+   "permalink": null,
+   "published_at": "2026-12-22T07:05:50+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Vltava in Prague 2014 021.jpg",
+     "author": "Yamen",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Vltava_in_Prague_2014_021.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 3,
+     "title": "2021 tram track reconstruction in Nusle 09.jpg",
+     "author": "Joker Island",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:2021_tram_track_reconstruction_in_Nusle_09.jpg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 4,
+     "title": "Vltava in Prague 2014 014.jpg",
+     "author": "Yamen",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Vltava_in_Prague_2014_014.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Landscape (55957532).jpeg",
+     "author": "Tobit Bilderwelten",
+     "license": "CC BY 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Landscape_(55957532).jpeg",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "slide": 6,
+     "title": "Prague Charles Bridge 2021 17.jpg",
+     "author": "Scotch Mist",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Prague_Charles_Bridge_2021_17.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 1,
+     "title": "California Coastal National Monument (19006632572).jpg",
+     "author": "Bureau of Land Management",
+     "license": "Public domain",
+     "file_page": "https://commons.wikimedia.org/wiki/File:California_Coastal_National_Monument_(19006632572).jpg"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "cal-202612172321-castle-ruin-hike-versus-parking-lot",
    "title": "A Californian in Prague: Your Czech castle ruin comes with a trail, not a parking lot 🥾",
