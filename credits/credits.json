@@ -1,6 +1,63 @@
 {
- "updated_at": "2026-12-23T07:01:31+00:00",
+ "updated_at": "2026-12-23T16:10:56+00:00",
  "posts": [
+  {
+   "slug": "cal-202612092320-skola-v-prirode",
+   "title": "A Californian in Prague: My California outdoor school has a Czech cousin: škola v přírodě 🌲",
+   "permalink": null,
+   "published_at": "2026-12-23T16:10:56+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Lychnis viscaria 080.JPG",
+     "author": "I.Sáček, senior",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Lychnis_viscaria_080.JPG",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Sunrise over a meadow (Unsplash).jpg",
+     "author": "Jakub Kriz jakubkriz",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Sunrise_over_a_meadow_(Unsplash).jpg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Valley of Berounka river (51094804399).jpg",
+     "author": "Ted Moravec",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Valley_of_Berounka_river_(51094804399).jpg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 4,
+     "title": "Děčín Elbcanyon lub 2024-07-21 img01.jpg",
+     "author": "Lukas Beck",
+     "license": "CC BY 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:D%C4%9B%C4%8D%C3%ADn_Elbcanyon_lub_2024-07-21_img01.jpg",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Pravčická brána v listopadovém ranním světle.jpg",
+     "author": "Ivana Hollmannová",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Prav%C4%8Dick%C3%A1_br%C3%A1na_v_listopadov%C3%A9m_rann%C3%ADm_sv%C4%9Btle.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 1,
+     "title": "Redwoods in CA - 53645819177.jpg",
+     "author": "jhvanwa",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Redwoods_in_CA_-_53645819177.jpg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "cal-202612182320-saturday-noon-small-town-shops",
    "title": "A Californian in Prague: Saturday errands in a Czech small town run on a different clock. My California plan needed a rewrite.",
