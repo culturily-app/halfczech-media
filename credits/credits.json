@@ -1,6 +1,65 @@
 {
- "updated_at": "2026-12-24T07:11:56+00:00",
+ "updated_at": "2026-12-24T16:11:24+00:00",
  "posts": [
+  {
+   "slug": "cal-202612222320-floorball-czech-gym-sport",
+   "title": "A Californian in Prague: Floorball, the sport you have likely never heard of, is big in Czech gyms 🏑",
+   "permalink": null,
+   "published_at": "2026-12-24T16:11:23+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Ženíškova str, Prague Chodov.jpg",
+     "author": "Czech Wikipedia user Packa",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:%C5%BDen%C3%AD%C5%A1kova_str,_Prague_Chodov.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Gymnasium, Schurz High School, Milwaukee Avenue and Addison Street, Irving Park, Chicago, IL - 54521824849.jpg",
+     "author": "w_lemay",
+     "license": "CC BY-SA 2.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Gymnasium,_Schurz_High_School,_Milwaukee_Avenue_and_Addison_Street,_Irving_Park,_Chicago,_IL_-_54521824849.jpg",
+     "found_via": "Openverse",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+     "slide": 4,
+     "title": "Central Catholic High School gymnasium, Bloomington Illinois.JPG",
+     "author": "EyeTripleE",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Central_Catholic_High_School_gymnasium,_Bloomington_Illinois.JPG",
+     "found_via": "Openverse",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Floorball stick blade.jpg",
+     "author": "Petey21",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Floorball_stick_blade.jpg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 7,
+     "title": "Jan Nepomucen praga wisnia6522.jpg",
+     "author": "Wisniowy",
+     "license": "Public domain",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Jan_Nepomucen_praga_wisnia6522.jpg"
+    },
+    {
+     "slide": 1,
+     "title": "McLoughlin High School Gymnasium.jpg",
+     "author": "FriendlyToaster",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:McLoughlin_High_School_Gymnasium.jpg",
+     "found_via": "Openverse",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "new-202612222320-koruna-euro-debate-change-crowns",
    "title": "New to Prague / Czech Republic: Koruna or euro? Pay in euros in a Czech shop and the change comes back in crowns",
