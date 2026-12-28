@@ -1,6 +1,71 @@
 {
- "updated_at": "2026-12-27T16:15:25+00:00",
+ "updated_at": "2026-12-28T07:05:58+00:00",
  "posts": [
+  {
+   "slug": "cal-202612172321-czech-paid-holiday-standard-vs-uk",
+   "title": "A Californian in Prague: Paid holiday as the standard: Prague, the UK and my California brain 🏕",
+   "permalink": null,
+   "published_at": "2026-12-28T07:05:57+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Sunset Over Krkonose Mountains (89654475).jpeg",
+     "author": "Lukas F",
+     "license": "CC BY 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Sunset_Over_Krkonose_Mountains_(89654475).jpeg",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "slide": 2,
+     "title": "US101sRoad-FariaBeachCA (31532356412).jpg",
+     "author": "formulanone from Huntsville, United States",
+     "license": "CC BY-SA 2.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:US101sRoad-FariaBeachCA_(31532356412).jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Nationalpark Böhmische Schweiz 20260919 Ansichten Mühlweg 10.jpg",
+     "author": "NutzerAusBerlin",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Nationalpark_B%C3%B6hmische_Schweiz_20260919_Ansichten_M%C3%BChlweg_10.jpg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 4,
+     "title": "Tent in vineyards near Velké Pavlovice 2020.jpg",
+     "author": "Tadeáš Bednarz",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Tent_in_vineyards_near_Velk%C3%A9_Pavlovice_2020.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Clouds above Luční hora, Krkonoše Mountains (1).jpg",
+     "author": "Tadeáš Gregor",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Clouds_above_Lu%C4%8Dn%C3%AD_hora,_Krkono%C5%A1e_Mountains_(1).jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 6,
+     "title": "Bohemian Switzerland 2015 16.jpg",
+     "author": "Perituss",
+     "license": "CC0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Bohemian_Switzerland_2015_16.jpg",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "slide": 7,
+     "title": "Prague Charles Bridge 2021 36.jpg",
+     "author": "Scotch Mist",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Prague_Charles_Bridge_2021_36.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "cal-202612172321-autumn-colours-listopad-first-time",
    "title": "A Californian in Prague: Real autumn colours, the first time: my California eyes met a Czech listopad 🍂",
