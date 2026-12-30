@@ -1,6 +1,63 @@
 {
- "updated_at": "2026-12-29T16:06:56+00:00",
+ "updated_at": "2026-12-30T07:05:55+00:00",
  "posts": [
+  {
+   "slug": "cal-202612202320-moravian-wine-trails-cycling",
+   "title": "A Californian in Prague: Cycling the Moravian wine trails: my California Napa plan skipped the car 🚲",
+   "permalink": null,
+   "published_at": "2026-12-30T07:05:55+00:00",
+   "photos": [
+    {
+     "slide": 1,
+     "title": "Pálava hills from west.JPG",
+     "author": "Jan Sapák",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:P%C3%A1lava_hills_from_west.JPG",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 2,
+     "title": "Vineyard (149382455).jpeg",
+     "author": "Paweł Domański",
+     "license": "CC BY 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Vineyard_(149382455).jpeg",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "slide": 3,
+     "title": "Havraníky (1), vinný sklípek.JPG",
+     "author": "Michal Klajban",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Havran%C3%ADky_(1),_vinn%C3%BD_skl%C3%ADpek.JPG",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 4,
+     "title": "Havraníky (46).JPG",
+     "author": "Michal Klajban",
+     "license": "CC BY-SA 3.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Havran%C3%ADky_(46).JPG",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "slide": 5,
+     "title": "Pálava Grape Cluster in South Moravia.jpg",
+     "author": "Arielle.desoucey",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:P%C3%A1lava_Grape_Cluster_in_South_Moravia.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "slide": 6,
+     "title": "Television tower on Děvín (Pálava) 2020.jpg",
+     "author": "Tadeáš Bednarz",
+     "license": "CC BY-SA 4.0",
+     "file_page": "https://commons.wikimedia.org/wiki/File:Television_tower_on_D%C4%9Bv%C3%ADn_(P%C3%A1lava)_2020.jpg",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "sources": []
+  },
   {
    "slug": "cal-202612222320-vodaci-canoe-river-weekend-versus-califo",
    "title": "A Californian in Prague: Vodáci: the Czech weekend on a river, not a beach. My California brain adjusts 🛶",
